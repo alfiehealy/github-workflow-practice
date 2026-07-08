@@ -1,5 +1,8 @@
-# github-achievement-lab-20260708-114531
+# github-workflow-practice
 
-Temporary repo for learning GitHub issue, branch, PR, and co-author workflows.
+A small personal repo where I practiced the day-to-day GitHub workflow:
+opening and closing issues, working on separate branches, and opening/merging
+pull requests.
 
-Created by `github_badge_lab.py` — safe to archive or delete once you're done.
+Nothing fancy in here — just a scratch space for getting comfortable with the
+mechanics before using them on real projects.
